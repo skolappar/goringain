@@ -97,7 +97,8 @@ details.vuxen p { margin: 8px 0; }
 /* ---------- game screen ---------- */
 #spel { flex-direction: column; min-height: 100vh; min-height: 100dvh; max-width: 1100px; margin: 0 auto; padding: 8px 12px 12px; }
 .spelrad { display: flex; align-items: center; gap: 8px; }
-.spelrad .titel { flex: 1; font-weight: 800; font-size: 20px; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.spelrad .titel { flex: 1; min-width: 0; font-weight: 800; font-size: 20px; line-height: 1.15; text-align: center; }
+@media (max-width: 520px) { .spelrad .titel { font-size: 16px; } }
 .ikon { width: 52px; height: 52px; padding: 0; font-size: 26px; flex: none; }
 .besked { display: flex; align-items: center; gap: 10px; margin: 8px 0; min-height: 64px; }
 .besked .kotte { width: 60px; height: 60px; }
